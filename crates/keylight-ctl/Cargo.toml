@@ -1,0 +1,9 @@
+[package]
+name = "keylight-ctl"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.6", features = ["derive"] }
+keylight-core = { path = "../keylight-core" }
+serde_json = "1.0"

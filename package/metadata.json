@@ -1,0 +1,21 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "PolygonPrincess"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Control Elgato Key Light brightness, color temperature, and power",
+        "EnabledByDefault": true,
+        "Icon": "keylight-plasmoid",
+        "Id": "io.local.keylight.plasmoid",
+        "License": "MIT",
+        "Name": "Key Light Control",
+        "Version": "0.1.0"
+    },
+    "X-Plasma-API-Minimum-Version": "6.0",
+    "X-Plasma-NotificationArea": "true",
+    "X-Plasma-NotificationAreaCategory": "Hardware"
+}

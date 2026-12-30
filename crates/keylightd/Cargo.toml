@@ -1,0 +1,27 @@
+[package]
+name = "keylightd"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+bytes = "1.12"
+chrono = { version = "0.4", features = ["serde"] }
+clap = { version = "4.6", features = ["derive"] }
+http = "1.5"
+http-body-util = "0.1"
+hyper = { version = "1.13", features = ["client", "http1"] }
+hyper-util = { version = "0.1", features = ["tokio"] }
+keylight-core = { path = "../keylight-core" }
+libc = "0.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+simple-dns = "0.13"
+socket2 = "0.6"
+thiserror = "2.0"
+tokio = { version = "1.54", features = ["rt-multi-thread", "macros", "net", "time", "sync", "signal", "io-util"] }
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+[dev-dependencies]
+hyper = { version = "1.13", features = ["server", "http1"] }
+tempfile = "3.27"
